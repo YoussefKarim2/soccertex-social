@@ -1192,9 +1192,10 @@
       "video": "video/goalkeeper--business.mp4",
       "pillar": "4 Built for Clubs",
       "cover": "video/goalkeeper--business.cover.jpg",
-      "status": "queued",
+      "status": "missed",
       "veto_until": "2026-11-26T15:30:00+00:00",
-      "note": "Publishes to the SoccerTex Company Page once LI_ORGANIZATION_ID is set, and to the signed-in member's profile until then. The Page route needs Community Management API Development tier — a 1–4 week review, gated on a confirmed account email, a LinkedIn Page, a business email and a published privacy policy."
+      "note": "Publishes to the SoccerTex Company Page once LI_ORGANIZATION_ID is set, and to the signed-in member's profile until then. The Page route needs Community Management API Development tier — a 1–4 week review, gated on a confirmed account email, a LinkedIn Page, a business email and a published privacy policy.",
+      "missed_reason": "LinkedIn was not connected when this was due."
     },
     {
       "id": "pem-cumulation--instagram--20261127-1730",
@@ -1243,8 +1244,15 @@
       "video": "video/quality--social.mp4",
       "pillar": "3 Sourcing Math",
       "cover": "video/quality--social.cover.jpg",
-      "status": "queued",
-      "veto_until": "2026-11-27T12:30:00+00:00"
+      "status": "published",
+      "veto_until": "2026-11-27T12:30:00+00:00",
+      "result": {
+        "media_id": "17974508205192763",
+        "permalink": "https://www.instagram.com/reel/DgTHEcevcmS/",
+        "published_at": "2026-11-28T20:27:08+0000",
+        "verified": true,
+        "late_minutes": 476
+      }
     },
     {
       "id": "reorder--linkedin--20261128-1530",
@@ -1272,8 +1280,15 @@
       "video": "video/tech-pack--social.mp4",
       "pillar": "3 Sourcing Math",
       "cover": "video/tech-pack--social.cover.jpg",
-      "status": "queued",
-      "veto_until": "2026-11-27T17:30:00+00:00"
+      "status": "published",
+      "veto_until": "2026-11-27T17:30:00+00:00",
+      "result": {
+        "media_id": "18121411615791409",
+        "permalink": "https://www.instagram.com/reel/DgTHLKBSqHU/",
+        "published_at": "2026-11-28T20:27:59+0000",
+        "verified": true,
+        "late_minutes": 176
+      }
     },
     {
       "id": "seams--linkedin--20261129-1130",
