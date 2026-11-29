@@ -1266,9 +1266,10 @@
       "video": "video/reorder--business.mp4",
       "pillar": "4 Built for Clubs",
       "cover": "video/reorder--business.cover.jpg",
-      "status": "queued",
+      "status": "missed",
       "veto_until": "2026-11-27T15:30:00+00:00",
-      "note": "Publishes to the SoccerTex Company Page once LI_ORGANIZATION_ID is set, and to the signed-in member's profile until then. The Page route needs Community Management API Development tier — a 1–4 week review, gated on a confirmed account email, a LinkedIn Page, a business email and a published privacy policy."
+      "note": "Publishes to the SoccerTex Company Page once LI_ORGANIZATION_ID is set, and to the signed-in member's profile until then. The Page route needs Community Management API Development tier — a 1–4 week review, gated on a confirmed account email, a LinkedIn Page, a business email and a published privacy policy.",
+      "missed_reason": "LinkedIn was not connected when this was due."
     },
     {
       "id": "tech-pack--instagram--20261128-1730",
@@ -1317,8 +1318,15 @@
       "video": "video/cutting--social.mp4",
       "pillar": "1 Inside the Floor",
       "cover": "video/cutting--social.cover.jpg",
-      "status": "queued",
-      "veto_until": "2026-11-28T12:30:00+00:00"
+      "status": "published",
+      "veto_until": "2026-11-28T12:30:00+00:00",
+      "result": {
+        "media_id": "17929522296205473",
+        "permalink": "https://www.instagram.com/reel/DgVuMaUhA1T/",
+        "published_at": "2026-11-29T20:47:25+0000",
+        "verified": true,
+        "late_minutes": 497
+      }
     },
     {
       "id": "packing--linkedin--20261129-1530",
@@ -1346,8 +1354,15 @@
       "video": "video/wrong-supplier--social.mp4",
       "pillar": "3 Sourcing Math",
       "cover": "video/wrong-supplier--social.cover.jpg",
-      "status": "queued",
-      "veto_until": "2026-11-28T17:30:00+00:00"
+      "status": "published",
+      "veto_until": "2026-11-28T17:30:00+00:00",
+      "result": {
+        "media_id": "18232833307327541",
+        "permalink": "https://www.instagram.com/reel/DgVuW3fMsja/",
+        "published_at": "2026-11-29T20:48:47+0000",
+        "verified": true,
+        "late_minutes": 197
+      }
     },
     {
       "id": "sublimation-limits--linkedin--20261130-1130",
