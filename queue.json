@@ -1303,9 +1303,10 @@
       "video": "video/seams--business.mp4",
       "pillar": "2 Kit School",
       "cover": "video/seams--business.cover.jpg",
-      "status": "queued",
+      "status": "missed",
       "veto_until": "2026-11-28T11:30:00+00:00",
-      "note": "Publishes to the SoccerTex Company Page once LI_ORGANIZATION_ID is set, and to the signed-in member's profile until then. The Page route needs Community Management API Development tier — a 1–4 week review, gated on a confirmed account email, a LinkedIn Page, a business email and a published privacy policy."
+      "note": "Publishes to the SoccerTex Company Page once LI_ORGANIZATION_ID is set, and to the signed-in member's profile until then. The Page route needs Community Management API Development tier — a 1–4 week review, gated on a confirmed account email, a LinkedIn Page, a business email and a published privacy policy.",
+      "missed_reason": "LinkedIn was not connected when this was due."
     },
     {
       "id": "cutting--instagram--20261129-1230",
@@ -1390,8 +1391,15 @@
       "video": "video/sewing-line--social.mp4",
       "pillar": "1 Inside the Floor",
       "cover": "video/sewing-line--social.cover.jpg",
-      "status": "queued",
-      "veto_until": "2026-11-29T12:30:00+00:00"
+      "status": "published",
+      "veto_until": "2026-11-29T12:30:00+00:00",
+      "result": {
+        "media_id": "18135657094894356",
+        "permalink": "https://www.instagram.com/reel/DgXlnwgNTdx/",
+        "published_at": "2026-11-30T14:11:10+0000",
+        "verified": true,
+        "late_minutes": 100
+      }
     },
     {
       "id": "lead-time--linkedin--20261130-1530",
