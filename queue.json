@@ -1340,9 +1340,10 @@
       "video": "video/packing--business.mp4",
       "pillar": "1 Inside the Floor",
       "cover": "video/packing--business.cover.jpg",
-      "status": "queued",
+      "status": "missed",
       "veto_until": "2026-11-28T15:30:00+00:00",
-      "note": "Publishes to the SoccerTex Company Page once LI_ORGANIZATION_ID is set, and to the signed-in member's profile until then. The Page route needs Community Management API Development tier — a 1–4 week review, gated on a confirmed account email, a LinkedIn Page, a business email and a published privacy policy."
+      "note": "Publishes to the SoccerTex Company Page once LI_ORGANIZATION_ID is set, and to the signed-in member's profile until then. The Page route needs Community Management API Development tier — a 1–4 week review, gated on a confirmed account email, a LinkedIn Page, a business email and a published privacy policy.",
+      "missed_reason": "LinkedIn was not connected when this was due."
     },
     {
       "id": "wrong-supplier--instagram--20261129-1730",
@@ -1427,8 +1428,15 @@
       "video": "video/small-orders--social.mp4",
       "pillar": "3 Sourcing Math",
       "cover": "video/small-orders--social.cover.jpg",
-      "status": "queued",
-      "veto_until": "2026-11-29T17:30:00+00:00"
+      "status": "published",
+      "veto_until": "2026-11-29T17:30:00+00:00",
+      "result": {
+        "media_id": "18149130085600618",
+        "permalink": "https://www.instagram.com/reel/DgZSH9zumIs/",
+        "published_at": "2026-12-01T05:59:07+0000",
+        "verified": true,
+        "late_minutes": 749
+      }
     },
     {
       "id": "white-kit--linkedin--20261201-1130",
