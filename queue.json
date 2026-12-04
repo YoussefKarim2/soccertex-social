@@ -1593,9 +1593,10 @@
       "video": "video/factory-questions--business.mp4",
       "pillar": "2 Kit School",
       "cover": "video/factory-questions--business.cover.jpg",
-      "status": "queued",
+      "status": "missed",
       "veto_until": "2026-12-02T11:30:00+00:00",
-      "note": "Publishes to the SoccerTex Company Page once LI_ORGANIZATION_ID is set, and to the signed-in member's profile until then. The Page route needs Community Management API Development tier — a 1–4 week review, gated on a confirmed account email, a LinkedIn Page, a business email and a published privacy policy."
+      "note": "Publishes to the SoccerTex Company Page once LI_ORGANIZATION_ID is set, and to the signed-in member's profile until then. The Page route needs Community Management API Development tier — a 1–4 week review, gated on a confirmed account email, a LinkedIn Page, a business email and a published privacy policy.",
+      "missed_reason": "LinkedIn was not connected when this was due."
     },
     {
       "id": "nameset--instagram--20261203-1230",
@@ -1629,9 +1630,10 @@
       "video": "video/europe-duty--business.mp4",
       "pillar": "3 Sourcing Math",
       "cover": "video/europe-duty--business.cover.jpg",
-      "status": "queued",
+      "status": "missed",
       "veto_until": "2026-12-02T15:30:00+00:00",
-      "note": "Publishes to the SoccerTex Company Page once LI_ORGANIZATION_ID is set, and to the signed-in member's profile until then. The Page route needs Community Management API Development tier — a 1–4 week review, gated on a confirmed account email, a LinkedIn Page, a business email and a published privacy policy."
+      "note": "Publishes to the SoccerTex Company Page once LI_ORGANIZATION_ID is set, and to the signed-in member's profile until then. The Page route needs Community Management API Development tier — a 1–4 week review, gated on a confirmed account email, a LinkedIn Page, a business email and a published privacy policy.",
+      "missed_reason": "LinkedIn was not connected when this was due."
     },
     {
       "id": "decoration--instagram--20261203-1730",
@@ -1680,8 +1682,15 @@
       "video": "video/kit-decisions--social.mp4",
       "pillar": "4 Built for Clubs",
       "cover": "video/kit-decisions--social.cover.jpg",
-      "status": "queued",
-      "veto_until": "2026-12-03T12:30:00+00:00"
+      "status": "published",
+      "veto_until": "2026-12-03T12:30:00+00:00",
+      "result": {
+        "media_id": "18651766543007644",
+        "permalink": "https://www.instagram.com/reel/Dgifr_bhYKA/",
+        "published_at": "2026-12-04T19:50:48+0000",
+        "verified": true,
+        "late_minutes": 440
+      }
     },
     {
       "id": "pem-cumulation--linkedin--20261204-1530",
@@ -1709,8 +1718,15 @@
       "video": "video/gsm--social.mp4",
       "pillar": "2 Kit School",
       "cover": "video/gsm--social.cover.jpg",
-      "status": "queued",
-      "veto_until": "2026-12-03T17:30:00+00:00"
+      "status": "published",
+      "veto_until": "2026-12-03T17:30:00+00:00",
+      "result": {
+        "media_id": "18401413462167509",
+        "permalink": "https://www.instagram.com/reel/Dgifw5Cistf/",
+        "published_at": "2026-12-04T19:51:30+0000",
+        "verified": true,
+        "late_minutes": 140
+      }
     },
     {
       "id": "quality--linkedin--20261205-1130",
