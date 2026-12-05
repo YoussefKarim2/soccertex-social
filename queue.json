@@ -1704,9 +1704,10 @@
       "video": "video/pem-cumulation--business.mp4",
       "pillar": "3 Sourcing Math",
       "cover": "video/pem-cumulation--business.cover.jpg",
-      "status": "queued",
+      "status": "missed",
       "veto_until": "2026-12-03T15:30:00+00:00",
-      "note": "Publishes to the SoccerTex Company Page once LI_ORGANIZATION_ID is set, and to the signed-in member's profile until then. The Page route needs Community Management API Development tier — a 1–4 week review, gated on a confirmed account email, a LinkedIn Page, a business email and a published privacy policy."
+      "note": "Publishes to the SoccerTex Company Page once LI_ORGANIZATION_ID is set, and to the signed-in member's profile until then. The Page route needs Community Management API Development tier — a 1–4 week review, gated on a confirmed account email, a LinkedIn Page, a business email and a published privacy policy.",
+      "missed_reason": "LinkedIn was not connected when this was due."
     },
     {
       "id": "gsm--instagram--20261204-1730",
@@ -1755,8 +1756,15 @@
       "video": "video/goalkeeper--social.mp4",
       "pillar": "4 Built for Clubs",
       "cover": "video/goalkeeper--social.cover.jpg",
-      "status": "queued",
-      "veto_until": "2026-12-04T12:30:00+00:00"
+      "status": "published",
+      "veto_until": "2026-12-04T12:30:00+00:00",
+      "result": {
+        "media_id": "18122340418969979",
+        "permalink": "https://www.instagram.com/reel/DglLBifNzSA/",
+        "published_at": "2026-12-05T20:47:58+0000",
+        "verified": true,
+        "late_minutes": 497
+      }
     },
     {
       "id": "tech-pack--linkedin--20261205-1530",
@@ -1784,8 +1792,15 @@
       "video": "video/fabric-glossary--social.mp4",
       "pillar": "2 Kit School",
       "cover": "video/fabric-glossary--social.cover.jpg",
-      "status": "queued",
-      "veto_until": "2026-12-04T17:30:00+00:00"
+      "status": "published",
+      "veto_until": "2026-12-04T17:30:00+00:00",
+      "result": {
+        "media_id": "18649508884060833",
+        "permalink": "https://www.instagram.com/reel/DglLGm7iBid/",
+        "published_at": "2026-12-05T20:48:43+0000",
+        "verified": true,
+        "late_minutes": 197
+      }
     },
     {
       "id": "cutting--linkedin--20261206-1130",
