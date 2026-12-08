@@ -1,18 +1,18 @@
-preflight 2026-12-07T20:15:22Z
+preflight 2026-12-08T19:07:17Z
 
-queue      133 items, 32 still to publish
+queue      133 items, 30 still to publish
 cadence    two Instagram reels (12:30, 17:30 UTC) and two LinkedIn posts (11:30, 15:30 UTC) a day; auto-publish with a 24h veto window
 media base https://youssefkarim2.github.io/soccertex-social
 
-schedule   7 days · 2/day instagram, 2/day linkedin · 15 instagram, 17 linkedin · ids unique  OK
-           4 overdue and waiting for the next run
-captions   32 checked, 335–945 chars, inside the limits  OK
-media      64 distinct URLs to check
-           all 64 reachable, 107 MB in total  OK
+schedule   6 days · 2/day instagram, 2/day linkedin · 14 instagram, 16 linkedin · ids unique  OK
+           6 overdue and waiting for the next run
+captions   30 checked, 335–945 chars, inside the limits  OK
+media      60 distinct URLs to check
+           all 60 reachable, 102 MB in total  OK
 token      reads @soccertex.eg (id 17841417903547798)  OK
-quota      3 of 100 posts used in the last 24h
-           cadence needs 2 a day — room for 97 more right now  OK
-lateness   52 posts measured, median 283 min, worst 1247 min (embroidery--instagram--20261201-1230)
+quota      1 of 100 posts used in the last 24h
+           cadence needs 2 a day — room for 99 more right now  OK
+lateness   53 posts measured, median 283 min, worst 1247 min (embroidery--instagram--20261201-1230)
            a post landing over an hour late means the runner is not firing often enough for the slot
 
 preflight clean — every pending post has everything it needs
