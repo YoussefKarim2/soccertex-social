@@ -2088,8 +2088,15 @@
       "video": "video/white-kit--social.mp4",
       "pillar": "2 Kit School",
       "cover": "video/white-kit--social.cover.jpg",
-      "status": "queued",
-      "veto_until": "2026-12-08T17:30:00+00:00"
+      "status": "published",
+      "veto_until": "2026-12-08T17:30:00+00:00",
+      "result": {
+        "media_id": "18084873290552227",
+        "permalink": "https://www.instagram.com/reel/DgwkqvgTajV/",
+        "published_at": "2026-12-10T07:03:37+0000",
+        "verified": true,
+        "late_minutes": 813
+      }
     },
     {
       "id": "nameset--linkedin--20261210-1130",
