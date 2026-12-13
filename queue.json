@@ -2185,9 +2185,10 @@
       "video": "video/kit-decisions--business.mp4",
       "pillar": "4 Built for Clubs",
       "cover": "video/kit-decisions--business.cover.jpg",
-      "status": "queued",
+      "status": "missed",
       "veto_until": "2026-12-10T11:30:00+00:00",
-      "note": "Publishes to the SoccerTex Company Page once LI_ORGANIZATION_ID is set, and to the signed-in member's profile until then. The Page route needs Community Management API Development tier — a 1–4 week review, gated on a confirmed account email, a LinkedIn Page, a business email and a published privacy policy."
+      "note": "Publishes to the SoccerTex Company Page once LI_ORGANIZATION_ID is set, and to the signed-in member's profile until then. The Page route needs Community Management API Development tier — a 1–4 week review, gated on a confirmed account email, a LinkedIn Page, a business email and a published privacy policy.",
+      "missed_reason": "LinkedIn was not connected when this was due."
     },
     {
       "id": "europe-duty--instagram--20261211-1230",
@@ -2221,9 +2222,10 @@
       "video": "video/gsm--business.mp4",
       "pillar": "2 Kit School",
       "cover": "video/gsm--business.cover.jpg",
-      "status": "queued",
+      "status": "missed",
       "veto_until": "2026-12-10T15:30:00+00:00",
-      "note": "Publishes to the SoccerTex Company Page once LI_ORGANIZATION_ID is set, and to the signed-in member's profile until then. The Page route needs Community Management API Development tier — a 1–4 week review, gated on a confirmed account email, a LinkedIn Page, a business email and a published privacy policy."
+      "note": "Publishes to the SoccerTex Company Page once LI_ORGANIZATION_ID is set, and to the signed-in member's profile until then. The Page route needs Community Management API Development tier — a 1–4 week review, gated on a confirmed account email, a LinkedIn Page, a business email and a published privacy policy.",
+      "missed_reason": "LinkedIn was not connected when this was due."
     },
     {
       "id": "factory-questions--instagram--20261211-1730",
@@ -2272,8 +2274,15 @@
       "video": "video/pem-cumulation--social.mp4",
       "pillar": "3 Sourcing Math",
       "cover": "video/pem-cumulation--social.cover.jpg",
-      "status": "queued",
-      "veto_until": "2026-12-11T12:30:00+00:00"
+      "status": "published",
+      "veto_until": "2026-12-11T12:30:00+00:00",
+      "result": {
+        "media_id": "17996928066112990",
+        "permalink": "https://www.instagram.com/reel/Dg33-qyQs3Z/",
+        "published_at": "2026-12-13T03:07:07+0000",
+        "verified": true,
+        "late_minutes": 877
+      }
     },
     {
       "id": "fabric-glossary--linkedin--20261212-1530",
@@ -2301,8 +2310,15 @@
       "video": "video/shrinkage--social.mp4",
       "pillar": "2 Kit School",
       "cover": "video/shrinkage--social.cover.jpg",
-      "status": "queued",
-      "veto_until": "2026-12-11T17:30:00+00:00"
+      "status": "published",
+      "veto_until": "2026-12-11T17:30:00+00:00",
+      "result": {
+        "media_id": "18102496187406315",
+        "permalink": "https://www.instagram.com/reel/Dg34DNnqj-5/",
+        "published_at": "2026-12-13T03:07:48+0000",
+        "verified": true,
+        "late_minutes": 577
+      }
     },
     {
       "id": "reorder--linkedin--20261213-1130",
