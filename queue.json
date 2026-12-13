@@ -2259,9 +2259,10 @@
       "video": "video/goalkeeper--business.mp4",
       "pillar": "4 Built for Clubs",
       "cover": "video/goalkeeper--business.cover.jpg",
-      "status": "queued",
+      "status": "missed",
       "veto_until": "2026-12-11T11:30:00+00:00",
-      "note": "Publishes to the SoccerTex Company Page once LI_ORGANIZATION_ID is set, and to the signed-in member's profile until then. The Page route needs Community Management API Development tier — a 1–4 week review, gated on a confirmed account email, a LinkedIn Page, a business email and a published privacy policy."
+      "note": "Publishes to the SoccerTex Company Page once LI_ORGANIZATION_ID is set, and to the signed-in member's profile until then. The Page route needs Community Management API Development tier — a 1–4 week review, gated on a confirmed account email, a LinkedIn Page, a business email and a published privacy policy.",
+      "missed_reason": "LinkedIn was not connected when this was due."
     },
     {
       "id": "pem-cumulation--instagram--20261212-1230",
@@ -2295,9 +2296,10 @@
       "video": "video/fabric-glossary--business.mp4",
       "pillar": "2 Kit School",
       "cover": "video/fabric-glossary--business.cover.jpg",
-      "status": "queued",
+      "status": "missed",
       "veto_until": "2026-12-11T15:30:00+00:00",
-      "note": "Publishes to the SoccerTex Company Page once LI_ORGANIZATION_ID is set, and to the signed-in member's profile until then. The Page route needs Community Management API Development tier — a 1–4 week review, gated on a confirmed account email, a LinkedIn Page, a business email and a published privacy policy."
+      "note": "Publishes to the SoccerTex Company Page once LI_ORGANIZATION_ID is set, and to the signed-in member's profile until then. The Page route needs Community Management API Development tier — a 1–4 week review, gated on a confirmed account email, a LinkedIn Page, a business email and a published privacy policy.",
+      "missed_reason": "LinkedIn was not connected when this was due."
     },
     {
       "id": "shrinkage--instagram--20261212-1730",
@@ -2346,8 +2348,15 @@
       "video": "video/tech-pack--social.mp4",
       "pillar": "3 Sourcing Math",
       "cover": "video/tech-pack--social.cover.jpg",
-      "status": "queued",
-      "veto_until": "2026-12-12T12:30:00+00:00"
+      "status": "published",
+      "veto_until": "2026-12-12T12:30:00+00:00",
+      "result": {
+        "media_id": "18144745489625034",
+        "permalink": "https://www.instagram.com/reel/Dg5fhSUNMe2/",
+        "published_at": "2026-12-13T18:11:50+0000",
+        "verified": true,
+        "late_minutes": 341
+      }
     },
     {
       "id": "cheap-vs-good--linkedin--20261213-1530",
@@ -2375,8 +2384,15 @@
       "video": "video/quality--social.mp4",
       "pillar": "3 Sourcing Math",
       "cover": "video/quality--social.cover.jpg",
-      "status": "queued",
-      "veto_until": "2026-12-12T17:30:00+00:00"
+      "status": "published",
+      "veto_until": "2026-12-12T17:30:00+00:00",
+      "result": {
+        "media_id": "18475748986187722",
+        "permalink": "https://www.instagram.com/reel/Dg5fmvjuGXI/",
+        "published_at": "2026-12-13T18:12:33+0000",
+        "verified": true,
+        "late_minutes": 41
+      }
     },
     {
       "id": "packing--linkedin--20261214-1130",
