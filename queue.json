@@ -2333,9 +2333,10 @@
       "video": "video/reorder--business.mp4",
       "pillar": "4 Built for Clubs",
       "cover": "video/reorder--business.cover.jpg",
-      "status": "queued",
+      "status": "missed",
       "veto_until": "2026-12-12T11:30:00+00:00",
-      "note": "Publishes to the SoccerTex Company Page once LI_ORGANIZATION_ID is set, and to the signed-in member's profile until then. The Page route needs Community Management API Development tier — a 1–4 week review, gated on a confirmed account email, a LinkedIn Page, a business email and a published privacy policy."
+      "note": "Publishes to the SoccerTex Company Page once LI_ORGANIZATION_ID is set, and to the signed-in member's profile until then. The Page route needs Community Management API Development tier — a 1–4 week review, gated on a confirmed account email, a LinkedIn Page, a business email and a published privacy policy.",
+      "missed_reason": "LinkedIn was not connected when this was due."
     },
     {
       "id": "tech-pack--instagram--20261213-1230",
@@ -2369,9 +2370,10 @@
       "video": "video/cheap-vs-good--business.mp4",
       "pillar": "2 Kit School",
       "cover": "video/cheap-vs-good--business.cover.jpg",
-      "status": "queued",
+      "status": "missed",
       "veto_until": "2026-12-12T15:30:00+00:00",
-      "note": "Publishes to the SoccerTex Company Page once LI_ORGANIZATION_ID is set, and to the signed-in member's profile until then. The Page route needs Community Management API Development tier — a 1–4 week review, gated on a confirmed account email, a LinkedIn Page, a business email and a published privacy policy."
+      "note": "Publishes to the SoccerTex Company Page once LI_ORGANIZATION_ID is set, and to the signed-in member's profile until then. The Page route needs Community Management API Development tier — a 1–4 week review, gated on a confirmed account email, a LinkedIn Page, a business email and a published privacy policy.",
+      "missed_reason": "LinkedIn was not connected when this was due."
     },
     {
       "id": "quality--instagram--20261213-1730",
@@ -2420,8 +2422,15 @@
       "video": "video/wrong-supplier--social.mp4",
       "pillar": "3 Sourcing Math",
       "cover": "video/wrong-supplier--social.cover.jpg",
-      "status": "queued",
-      "veto_until": "2026-12-13T12:30:00+00:00"
+      "status": "published",
+      "veto_until": "2026-12-13T12:30:00+00:00",
+      "result": {
+        "media_id": "17921755704470181",
+        "permalink": "https://www.instagram.com/reel/Dg9o9vOz0Ft/",
+        "published_at": "2026-12-15T08:51:22+0000",
+        "verified": true,
+        "late_minutes": 1221
+      }
     },
     {
       "id": "seams--linkedin--20261214-1530",
@@ -2449,8 +2458,15 @@
       "video": "video/cutting--social.mp4",
       "pillar": "1 Inside the Floor",
       "cover": "video/cutting--social.cover.jpg",
-      "status": "queued",
-      "veto_until": "2026-12-13T17:30:00+00:00"
+      "status": "published",
+      "veto_until": "2026-12-13T17:30:00+00:00",
+      "result": {
+        "media_id": "18508720084110286",
+        "permalink": "https://www.instagram.com/reel/Dg9pDXiSL7v/",
+        "published_at": "2026-12-15T08:52:06+0000",
+        "verified": true,
+        "late_minutes": 921
+      }
     }
   ]
 }
