@@ -2491,9 +2491,9 @@
       "kind": "reel",
       "publish_at": "2026-12-31T11:00:00+00:00",
       "caption": "Sublimation ink goes into the polyester fibre, so there's no print layer to peel.\n\nSave this for your next custom kit.\n\n#teamwear #sportswearmanufacturer #footballkit #madeinegypt",
-      "video": "video/real-printing.mp4",
+      "video": "video/real-printing-v2.mp4",
       "pillar": "1 Inside the Floor",
-      "cover": "video/real-printing.cover.jpg",
+      "cover": "video/real-printing-v2.cover.jpg",
       "status": "queued"
     },
     {
@@ -2504,9 +2504,61 @@
       "kind": "reel",
       "publish_at": "2027-01-04T13:00:00+00:00",
       "caption": "How is a football crest stitched? Many needles, one row.\n\nWhose crest should we show next?\n\n#teamwear #sportswearmanufacturer #footballkit #madeinegypt",
-      "video": "video/real-embroidery.mp4",
+      "video": "video/real-embroidery-v2.mp4",
       "pillar": "1 Inside the Floor",
-      "cover": "video/real-embroidery.cover.jpg",
+      "cover": "video/real-embroidery-v2.cover.jpg",
+      "status": "queued"
+    },
+    {
+      "id": "real-quality--instagram--20270105-1300",
+      "topic": "real-quality",
+      "platform": "instagram",
+      "variant": "factory",
+      "kind": "reel",
+      "publish_at": "2027-01-05T13:00:00+00:00",
+      "caption": "Would you spot a fault?\n\nQuality control on teamwear, by hand.\n\nWhat do you check first on a new shirt?\n\n#teamwear #sportswearmanufacturer #footballkit #madeinegypt",
+      "video": "video/real-quality.mp4",
+      "pillar": "1 Inside the Floor",
+      "cover": "video/real-quality.cover.jpg",
+      "status": "queued"
+    },
+    {
+      "id": "real-sewing--instagram--20270106-1600",
+      "topic": "real-sewing",
+      "platform": "instagram",
+      "variant": "factory",
+      "kind": "reel",
+      "publish_at": "2027-01-06T16:00:00+00:00",
+      "caption": "Watch the needle, then look up. This is where custom teamwear comes together.\n\nSend it to your kit manager.\n\n#teamwear #sportswearmanufacturer #footballkit #madeinegypt",
+      "video": "video/real-sewing.mp4",
+      "pillar": "1 Inside the Floor",
+      "cover": "video/real-sewing.cover.jpg",
+      "status": "queued"
+    },
+    {
+      "id": "real-intro--instagram--20270107-1100",
+      "topic": "real-intro",
+      "platform": "instagram",
+      "variant": "factory",
+      "kind": "reel",
+      "publish_at": "2027-01-07T11:00:00+00:00",
+      "caption": "Who makes your kit?\n\nEmbroidery, printing, cutting, sewing and quality control at our factory in Egypt.\n\nMessage us about your order.\n\n#teamwear #sportswearmanufacturer #footballkit #madeinegypt",
+      "video": "video/real-intro.mp4",
+      "pillar": "1 Inside the Floor",
+      "cover": "video/real-intro.cover.jpg",
+      "status": "queued"
+    },
+    {
+      "id": "real-laser--instagram--20270111-1300",
+      "topic": "real-laser",
+      "platform": "instagram",
+      "variant": "factory",
+      "kind": "reel",
+      "publish_at": "2027-01-11T13:00:00+00:00",
+      "caption": "Our laser cutter at work. Printed fabric goes in, cut panels roll off, and the next stop is sewing.\n\nWant to see it live? Message us for a video call.\n\n#teamwear #sportswearmanufacturer #footballkit #madeinegypt",
+      "video": "video/real-laser.mp4",
+      "pillar": "1 Inside the Floor",
+      "cover": "video/real-laser.cover.jpg",
       "status": "queued"
     }
   ]
