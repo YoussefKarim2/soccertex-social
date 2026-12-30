@@ -1,4 +1,4 @@
-preflight 2026-12-30T14:19:50Z
+preflight 2026-12-30T14:44:12Z
 
 queue      139 items, 6 still to publish
 cadence    two Instagram reels (12:30, 17:30 UTC) and two LinkedIn posts (11:30, 15:30 UTC) a day; auto-publish with a 24h veto window
