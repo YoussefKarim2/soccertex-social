@@ -2469,6 +2469,45 @@
         "verified": true,
         "late_minutes": 921
       }
+    },
+    {
+      "id": "real-cutting--instagram--20261230-1600",
+      "topic": "real-cutting",
+      "platform": "instagram",
+      "variant": "factory",
+      "kind": "reel",
+      "publish_at": "2026-12-30T16:00:00+00:00",
+      "caption": "Why does he wear a steel glove? Because the blade runs right beside his hand.\n\nFabric cutting at our sportswear factory in Egypt.\n\nWould you do it?\n\n#teamwear #sportswearmanufacturer #footballkit #madeinegypt",
+      "video": "video/real-cutting.mp4",
+      "pillar": "1 Inside the Floor",
+      "cover": "video/real-cutting.cover.jpg",
+      "status": "queued"
+    },
+    {
+      "id": "real-printing--instagram--20261231-1100",
+      "topic": "real-printing",
+      "platform": "instagram",
+      "variant": "factory",
+      "kind": "reel",
+      "publish_at": "2026-12-31T11:00:00+00:00",
+      "caption": "Sublimation ink goes into the polyester fibre, so there's no print layer to peel.\n\nSave this for your next custom kit.\n\n#teamwear #sportswearmanufacturer #footballkit #madeinegypt",
+      "video": "video/real-printing.mp4",
+      "pillar": "1 Inside the Floor",
+      "cover": "video/real-printing.cover.jpg",
+      "status": "queued"
+    },
+    {
+      "id": "real-embroidery--instagram--20270104-1300",
+      "topic": "real-embroidery",
+      "platform": "instagram",
+      "variant": "factory",
+      "kind": "reel",
+      "publish_at": "2027-01-04T13:00:00+00:00",
+      "caption": "How is a football crest stitched? Many needles, one row.\n\nWhose crest should we show next?\n\n#teamwear #sportswearmanufacturer #footballkit #madeinegypt",
+      "video": "video/real-embroidery.mp4",
+      "pillar": "1 Inside the Floor",
+      "cover": "video/real-embroidery.cover.jpg",
+      "status": "queued"
     }
   ]
 }
