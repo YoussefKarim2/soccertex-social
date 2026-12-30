@@ -1,19 +1,25 @@
-preflight 2026-12-30T13:22:26Z
+preflight 2026-12-30T14:05:30Z
 
-6 problem(s) would stop a post going out:
-  - real-cutting.cover.jpg: HTTP 404
-  - real-cutting.mp4: HTTP 404
-  - real-embroidery.cover.jpg: HTTP 404
-  - real-embroidery.mp4: HTTP 404
-  - real-printing.cover.jpg: HTTP 404
-  - real-printing.mp4: HTTP 404
-queue      136 items, 3 still to publish
+12 problem(s) would stop a post going out:
+  - real-embroidery-v2.cover.jpg: HTTP 404
+  - real-embroidery-v2.mp4: HTTP 404
+  - real-intro.cover.jpg: HTTP 404
+  - real-intro.mp4: HTTP 404
+  - real-laser.cover.jpg: HTTP 404
+  - real-laser.mp4: HTTP 404
+  - real-printing-v2.cover.jpg: HTTP 404
+  - real-printing-v2.mp4: HTTP 404
+  - real-quality.cover.jpg: HTTP 404
+  - real-quality.mp4: HTTP 404
+  - real-sewing.cover.jpg: HTTP 404
+  - real-sewing.mp4: HTTP 404
+queue      140 items, 7 still to publish
 cadence    two Instagram reels (12:30, 17:30 UTC) and two LinkedIn posts (11:30, 15:30 UTC) a day; auto-publish with a 24h veto window
 media base https://youssefkarim2.github.io/soccertex-social
 
-schedule   2 days · 1/day instagram · 3 instagram · ids unique  OK
-captions   3 checked, 151–208 chars, inside the limits  OK
-media      6 distinct URLs to check
+schedule   6 days · 1/day instagram · 7 instagram · ids unique  OK
+captions   7 checked, 151–211 chars, inside the limits  OK
+media      14 distinct URLs to check
 token      reads @soccertex.eg (id 17841417903547798)  OK
 quota      0 of 100 posts used in the last 24h
            cadence needs 1 a day — room for 100 more right now  OK
