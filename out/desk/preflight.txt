@@ -1,4 +1,4 @@
-preflight 2026-12-31T14:55:40Z
+preflight 2027-01-01T15:25:34Z
 
 queue      139 items, 5 still to publish
 cadence    two Instagram reels (12:30, 17:30 UTC) and two LinkedIn posts (11:30, 15:30 UTC) a day; auto-publish with a 24h veto window
@@ -9,8 +9,8 @@ captions   5 checked, 151–211 chars, inside the limits  OK
 media      10 distinct URLs to check
            all 10 reachable, 113 MB in total  OK
 token      reads @soccertex.eg (id 17841417903547798)  OK
-quota      1 of 100 posts used in the last 24h
-           cadence needs 1 a day — room for 99 more right now  OK
+quota      0 of 100 posts used in the last 24h
+           cadence needs 1 a day — room for 100 more right now  OK
 lateness   68 posts measured, median 324 min, worst 1247 min (embroidery--instagram--20261201-1230)
            a post landing over an hour late means the runner is not firing often enough for the slot
 
