@@ -1,10 +1,10 @@
-preflight 2027-01-01T15:25:34Z
+preflight 2027-01-02T14:05:42Z
 
 queue      139 items, 5 still to publish
 cadence    two Instagram reels (12:30, 17:30 UTC) and two LinkedIn posts (11:30, 15:30 UTC) a day; auto-publish with a 24h veto window
 media base https://youssefkarim2.github.io/soccertex-social
 
-schedule   5 days · 1/day instagram · 5 instagram · ids unique  OK
+schedule   4 days · 1/day instagram · 5 instagram · ids unique  OK
 captions   5 checked, 151–211 chars, inside the limits  OK
 media      10 distinct URLs to check
            all 10 reachable, 113 MB in total  OK
